@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Sanjay Kumar builds workflow automations, CRM integrations, Odoo storefront experiences and responsive websites.">
-<meta name="theme-color" content="#0b100f">
+<meta name="theme-color" content="#0c0c11">
 <title>Sanjay Kumar — Automation, AI & Odoo</title>
 <link rel="stylesheet" href="./styles.css">
 <script defer src="./app.js"></script>
@@ -12,26 +12,26 @@
 <body>
 <a class="skip" href="#work">Skip to projects</a>
 <header class="header shell">
-  <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SK</span><span>Sanjay Kumar</span></a>
+  <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SK</span><span class="wordmark-name">Sanjay Kumar</span></a>
   <nav aria-label="Main navigation">
-    <a href="#work">Work</a><a href="#services">Services</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    <a href="#work">Selected work</a><a href="#services">Services</a><a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
 <main id="top">
   <section class="hero shell" aria-labelledby="hero-title">
     <div class="hero-copy">
-      <p class="eyebrow"><i></i> Freelance developer · Chennai, India</p>
-      <h1 id="hero-title">Business systems<br>that <em>work together.</em></h1>
-      <p class="hero-intro">I build n8n workflows, CRM and AI integrations, and Odoo storefront features that make everyday work easier.</p>
+      <p class="eyebrow hero-kicker">Independent developer <span></span> Chennai, India</p>
+      <h1 id="hero-title">I connect the tools<br class="hero-break"> your business<br class="hero-break"> <em>runs on.</em></h1>
+      <p class="hero-intro">I build n8n workflows, CRM and AI integrations, and Odoo storefronts that help small teams spend less time on manual work.</p>
       <div class="actions">
-        <a class="button primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
-        <a class="button ghost" href="#contact">Discuss a project</a>
+        <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+        <a class="button ghost" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <div class="signal" id="signal">
       <canvas id="particles" aria-hidden="true"></canvas>
       <div class="signal-head">
-        <span><i></i> Particle field</span>
+        <span class="field-label"><i></i> Interactive field</span>
         <button id="motion" class="motion" type="button" aria-pressed="false" hidden>Pause motion</button>
       </div>
       <div class="signal-foot"><span id="field-hint">Explore with your pointer</span><button type="button" id="pulse" hidden>Send a pulse <span aria-hidden="true">↗</span></button></div>
@@ -39,7 +39,7 @@
   </section>
   <section class="work shell" id="work" aria-labelledby="work-title">
     <div class="section-head">
-      <div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work</h2></div>
+      <div><h2 id="work-title">Selected work</h2><p class="section-copy">Automation, storefront experiences, and business websites.</p></div>
       <div id="filters" class="filters" role="group" aria-label="Filter projects" hidden>
         <button type="button" data-filter="all" aria-pressed="true">All work</button>
         <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
@@ -51,7 +51,7 @@
     <div class="projects">
       <article class="project" data-category="automation" id="leadrelay">
         <div class="project-art lead-art" aria-hidden="true">
-          <div class="flow"><span>↳ <b>Intake</b></span><i></i><span>◎ <b>CRM</b></span><i></i><span>✦ <b>AI triage</b></span></div>
+          <div class="artifact flow-window"><div class="artifact-bar"><i></i><i></i><i></i><span>Lead intake workflow</span></div><div class="flow"><span><small>↳</small><b>Intake</b></span><i></i><span><small>◎</small><b>HubSpot</b></span><i></i><span><small>✦</small><b>AI triage</b></span></div></div>
         </div>
         <div class="project-body">
           <p class="label">Workflow automation &amp; CRM</p><h3>LeadRelay</h3>
@@ -62,7 +62,7 @@
       </article>
       <article class="project" data-category="odoo" id="cusvora">
         <div class="project-art odoo-art" aria-hidden="true">
-          <div class="mock-product"><div class="tee"><span>✦</span></div><div class="mock-sidebar"><i></i><i></i><i></i><b>Preview artwork</b></div></div>
+          <div class="artifact odoo-window"><div class="artifact-bar"><i></i><i></i><i></i><span>Cusvora storefront</span></div><div class="mock-product"><div class="mock-garment"><div class="tee"><span>✦</span></div></div><div class="mock-sidebar"><strong>Custom sweatshirt</strong><i></i><i></i><b>Preview artwork</b></div></div></div>
         </div>
         <div class="project-body">
           <p class="label">Odoo website &amp; eCommerce</p><h3>Cusvora</h3>
@@ -73,7 +73,7 @@
       </article>
       <article class="project" data-category="automation" id="relay">
         <div class="project-art relay-art" aria-hidden="true">
-          <div class="desk"><div><i></i><b>Brand inquiry</b><span>New</span></div><div><i></i><b>Creator pitch</b><span>Review</span></div><div><i></i><b>Follow-up</b><span>Due</span></div></div>
+          <div class="artifact relay-window"><div class="artifact-bar"><i></i><i></i><i></i><span>Partnership inbox</span></div><div class="desk"><div><i></i><b>Brand inquiry</b><span>New</span></div><div><i></i><b>Creator pitch</b><span>Review</span></div><div><i></i><b>Follow-up</b><span>Due</span></div></div></div>
         </div>
         <div class="project-body">
           <p class="label">Creator operations</p><h3>Relay Creator Desk</h3>
@@ -83,7 +83,7 @@
         </div>
       </article>
       <article class="project" data-category="web" id="buntea">
-        <div class="project-art bun-art" aria-hidden="true"><div class="menu-art"><small>THE MENU</small><strong>BUN TEA</strong><div><span>Tea &amp; coffee</span><span>Snacks &amp; rolls</span></div></div></div>
+        <div class="project-art bun-art" aria-hidden="true"><div class="artifact bun-window"><div class="artifact-bar"><i></i><i></i><i></i><span>Buntea Shop</span></div><div class="menu-art"><small>TAMBARAM · CHENNAI</small><strong>Bun Tea</strong><div><span>Coffee &amp; tea</span><span>Snacks &amp; rolls</span></div></div></div></div>
         <div class="project-body">
           <p class="label">Small business website</p><h3>Buntea Shop</h3>
           <p>Help café customers browse the menu, check prices and find directions on their phones.</p>
@@ -94,7 +94,7 @@
     </div>
   </section>
   <section class="services shell" id="services" aria-labelledby="services-title">
-    <p class="eyebrow">Services</p><h2 id="services-title">How I can help</h2>
+    <h2 id="services-title">How I can help</h2>
     <div class="service-grid">
       <article><span aria-hidden="true">↳</span><h3>Workflow &amp; API integration</h3><p>Connect forms, CRMs and business tools with n8n, webhooks and REST APIs.</p></article>
       <article><span aria-hidden="true">✦</span><h3>AI for everyday operations</h3><p>Classify inquiries, extract what matters and give your team drafts they can review.</p></article>
@@ -103,7 +103,7 @@
   </section>
   <section class="shell contact" id="contact" aria-labelledby="contact-title">
     <div class="contact-panel">
-      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">What should we build?</h2><p>Share the task you want to simplify, the tools you use, and what a good outcome looks like.</p>
+      <div><h2 id="contact-title">Let’s talk about<br><em>your project.</em></h2><p>Share the task you want to simplify, the tools you use, and what a good outcome looks like.</p>
       <div class="contact-links"><a href="mailto:thenovavoyage00@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/thenovavoyage-undefined-43119441a/">LinkedIn ↗</a><a href="https://github.com/thenovavoyage00-alt">GitHub ↗</a></div></div>
       <form id="brief" hidden>
         <label for="topic">What do you need?</label>

@@ -131,14 +131,14 @@ function startParticles(context) {
   let inView = true;
   let paused = preference.matches;
   let frame = 0;
-  let angle = 0.25;
+  let angle = 0.35;
   let last = 0;
   let pulseAt = -Infinity;
 
   function draw(time) {
     const centerX = width / 2;
     const centerY = height / 2;
-    const radius = Math.min(width * .325, height * .345);
+    const radius = Math.min(width * .325, height * .36);
     const ripple = time - pulseAt;
     const running = !paused && inView && !document.hidden;
     if (running && last) angle += Math.min(time - last, 34) * .00015;
@@ -147,13 +147,17 @@ function startParticles(context) {
     const sin = Math.sin(angle);
     context.clearRect(0, 0, width, height);
     for (const [index, star] of stars.entries()) {
-      context.fillStyle = index % 5 === 0 ? '#8ed7a47a' : '#caffda36';
+      context.fillStyle = index % 5 === 0 ? '#c9a7f28a' : '#e0d3ff36';
       context.fillRect(star.x * width, star.y * height, 1.35, 1.35);
     }
-    context.strokeStyle = '#a7ffc437';
+    context.strokeStyle = '#bba5f74f';
     context.lineWidth = .85;
     context.beginPath();
-    context.ellipse(centerX, centerY, radius * 1.39, radius * .39, -.32, 0, 2 * Math.PI);
+    context.ellipse(centerX, centerY, radius * 1.39, radius * .41, -.36, 0, 2 * Math.PI);
+    context.stroke();
+    context.beginPath();
+    context.strokeStyle = '#d2b8ff26';
+    context.ellipse(centerX, centerY, radius * 1.49, radius * .46, .44, 0, 2 * Math.PI);
     context.stroke();
     for (const point of points) {
       const z = point.z * cos - point.x * sin;
@@ -172,8 +176,8 @@ function startParticles(context) {
       }
       const size = .52 + depth * 1.17 + flash;
       context.fillStyle = point.index % 7 === 0
-        ? 'rgba(217, 255, 160,' + (.28 + .67 * depth) + ')'
-        : 'rgba(137, 245, 182,' + (.13 + .72 * depth) + ')';
+        ? 'rgba(249, 221, 191,' + (.28 + .67 * depth) + ')'
+        : 'rgba(184, 160, 250,' + (.13 + .72 * depth) + ')';
       context.beginPath();
       context.arc(screenX, screenY, size, 0, Math.PI * 2);
       context.fill();
