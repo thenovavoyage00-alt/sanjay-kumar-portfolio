@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sanjay Kumar builds workflow automations, CRM integrations, Odoo storefront experiences and responsive websites.">
+<meta name="theme-color" content="#0b100f">
+<title>Sanjay Kumar — Automation, AI & Odoo</title>
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="header shell">
+  <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SK</span><span>Sanjay Kumar</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#work">Work</a><a href="#services">Services</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero shell" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><i></i> Freelance developer · Chennai, India</p>
+      <h1 id="hero-title">Business systems<br>that <em>work together.</em></h1>
+      <p class="hero-intro">I build n8n workflows, CRM and AI integrations, and Odoo storefront features that make everyday work easier.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+        <a class="button ghost" href="#contact">Discuss a project</a>
+      </div>
+    </div>
+    <div class="signal" id="signal">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="signal-head">
+        <span><i></i> Particle field</span>
+        <button id="motion" class="motion" type="button" aria-pressed="false" hidden>Pause motion</button>
+      </div>
+      <div class="signal-foot"><span id="field-hint">Explore with your pointer</span><button type="button" id="pulse" hidden>Send a pulse <span aria-hidden="true">↗</span></button></div>
+    </div>
+  </section>
+  <section class="work shell" id="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work</h2></div>
+      <div id="filters" class="filters" role="group" aria-label="Filter projects" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All work</button>
+        <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+        <button type="button" data-filter="odoo" aria-pressed="false">Odoo</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+      </div>
+    </div>
+    <p id="result-count" class="sr-only" aria-live="polite"></p>
+    <div class="projects">
+      <article class="project" data-category="automation" id="leadrelay">
+        <div class="project-art lead-art" aria-hidden="true">
+          <div class="flow"><span>↳ <b>Intake</b></span><i></i><span>◎ <b>CRM</b></span><i></i><span>✦ <b>AI triage</b></span></div>
+        </div>
+        <div class="project-body">
+          <p class="label">Workflow automation &amp; CRM</p><h3>LeadRelay</h3>
+          <p>Turn website inquiries into HubSpot records with a priority, summary, and follow-up draft for review.</p>
+          <ul class="tags"><li>n8n</li><li>HubSpot</li><li>OpenAI</li><li>Netlify Functions</li></ul>
+          <a class="text-link case-link" href="#case-lead">View case study <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="project" data-category="odoo" id="cusvora">
+        <div class="project-art odoo-art" aria-hidden="true">
+          <div class="mock-product"><div class="tee"><span>✦</span></div><div class="mock-sidebar"><i></i><i></i><i></i><b>Preview artwork</b></div></div>
+        </div>
+        <div class="project-body">
+          <p class="label">Odoo website &amp; eCommerce</p><h3>Cusvora</h3>
+          <p>Let shoppers preview their own artwork on a sweatshirt before ordering.</p>
+          <ul class="tags"><li>Odoo Website</li><li>eCommerce</li><li>JavaScript</li></ul>
+          <a class="text-link case-link" href="#case-odoo">Try the product preview <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="project" data-category="automation" id="relay">
+        <div class="project-art relay-art" aria-hidden="true">
+          <div class="desk"><div><i></i><b>Brand inquiry</b><span>New</span></div><div><i></i><b>Creator pitch</b><span>Review</span></div><div><i></i><b>Follow-up</b><span>Due</span></div></div>
+        </div>
+        <div class="project-body">
+          <p class="label">Creator operations</p><h3>Relay Creator Desk</h3>
+          <p>Sort incoming partnership messages into an inbox with review, follow-up reminders and editable drafts.</p>
+          <ul class="tags"><li>Python</li><li>SQLite</li><li>Text classification</li></ul>
+          <a class="text-link case-link" href="#case-relay">View case study <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="project" data-category="web" id="buntea">
+        <div class="project-art bun-art" aria-hidden="true"><div class="menu-art"><small>THE MENU</small><strong>BUN TEA</strong><div><span>Tea &amp; coffee</span><span>Snacks &amp; rolls</span></div></div></div>
+        <div class="project-body">
+          <p class="label">Small business website</p><h3>Buntea Shop</h3>
+          <p>Help café customers browse the menu, check prices and find directions on their phones.</p>
+          <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind CSS</li></ul>
+          <a class="text-link case-link" href="#case-bun">View case study <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="services shell" id="services" aria-labelledby="services-title">
+    <p class="eyebrow">Services</p><h2 id="services-title">How I can help</h2>
+    <div class="service-grid">
+      <article><span aria-hidden="true">↳</span><h3>Workflow &amp; API integration</h3><p>Connect forms, CRMs and business tools with n8n, webhooks and REST APIs.</p></article>
+      <article><span aria-hidden="true">✦</span><h3>AI for everyday operations</h3><p>Classify inquiries, extract what matters and give your team drafts they can review.</p></article>
+      <article><span aria-hidden="true">◇</span><h3>Odoo &amp; web experiences</h3><p>Build responsive business sites and storefront features such as product previews.</p></article>
+    </div>
+  </section>
+  <section class="shell contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-panel">
+      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">What should we build?</h2><p>Share the task you want to simplify, the tools you use, and what a good outcome looks like.</p>
+      <div class="contact-links"><a href="mailto:thenovavoyage00@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/thenovavoyage-undefined-43119441a/">LinkedIn ↗</a><a href="https://github.com/thenovavoyage00-alt">GitHub ↗</a></div></div>
+      <form id="brief" hidden>
+        <label for="topic">What do you need?</label>
+        <select id="topic" name="topic" required><option value="">Select a service</option><option>Workflow automation</option><option>API or CRM integration</option><option>AI integration</option><option>Odoo or eCommerce</option><option>Business website</option><option>Something else</option></select>
+        <label for="scope">Project brief</label>
+        <textarea id="scope" name="scope" placeholder="Tools, current process, and the outcome you want" required maxlength="550" rows="3"></textarea>
+        <button class="button primary" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Opens your email app with the brief filled in.</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="shell footer"><span>Sanjay Kumar</span><a href="#top">Back to top ↑</a></footer>
+
+<section class="case-library shell" aria-label="Case studies">
+  <article id="case-lead"><p class="eyebrow">Workflow automation &amp; CRM</p><h2>LeadRelay</h2>
+    <p>A small agency can lose track of project inquiries when someone has to copy each message into its CRM.</p>
+    <h3>What I built</h3><p>A server-validated intake form and authenticated n8n workflow. An inquiry is saved to a HubSpot contact before n8n calls OpenAI. The workflow updates the same HubSpot note with the AI summary and draft, leaving the brief available for manual review if AI fails.</p>
+    <p class="case-note">Portfolio build. The repository includes a sample-data demo and instructions to connect live credentials.</p>
+    <a class="button primary" href="https://github.com/thenovavoyage00-alt/leadrelay">View GitHub repository ↗</a>
+  </article>
+  <article id="case-odoo"><p class="eyebrow">Odoo website &amp; eCommerce</p><h2>Cusvora</h2>
+    <p>Shoppers ordering custom apparel need to see how their design sits on the product before they commit.</p>
+    <h3>Odoo project work</h3><p>Built an upload-and-remove interaction inside Odoo Website and positioned the preview over the front product image, accounting for the storefront’s gallery and sticky header.</p>
+    <div class="preview-demo" hidden>
+      <div class="demo-garment"><div class="tee" role="img" aria-label="Illustration of a dark sweatshirt"><span id="sample-art" aria-hidden="true">✦</span><img id="art-image" alt="Your artwork on a sweatshirt" hidden></div></div>
+      <div><h3>Try the artwork overlay</h3><p>This simplified demo previews PNG, JPEG, or WebP on your device (up to 5 MB).</p><label for="art-upload">Choose an image</label><input type="file" id="art-upload" accept="image/png,image/jpeg,image/webp"><button type="button" id="art-reset" class="button ghost" disabled>Restore sample</button><p id="art-status" role="status"></p></div>
+    </div>
+  </article>
+  <article id="case-relay"><p class="eyebrow">Creator operations</p><h2>Relay Creator Desk</h2>
+    <p>Creator and brand partnership messages can bury deadlines, owners, and context in scattered conversations.</p>
+    <h3>What I built</h3><p>A desk for routing incoming messages to brand, creator, or review, with searchable records, follow-up dates and editable drafts. Ambiguous cases go to a human before they get a draft.</p>
+    <p class="case-note">The browser demo uses fictional records. The local Python version stores records in SQLite.</p>
+    <a class="button primary" href="https://relay-creator-desk.netlify.app/">Open demo ↗</a>
+  </article>
+  <article id="case-bun"><p class="eyebrow">Small business website</p><h2>Buntea Shop</h2>
+    <p>Café visitors in Tambaram need a simple way to see menu options and find the shop.</p>
+    <h3>What I built</h3><p>A responsive React website with a categorized menu, pricing, a featured selection, and direct links to call or get directions.</p>
+  </article>
+</section>
+<dialog id="case-dialog" aria-labelledby="dialog-title">
+  <form method="dialog" class="dialog-toolbar"><button class="motion" aria-label="Close case study">Close <span aria-hidden="true">×</span></button></form>
+  <div id="case-content"></div>
+</dialog>
+</body>
+</html>
